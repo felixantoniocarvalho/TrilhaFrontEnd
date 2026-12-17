@@ -1,0 +1,72 @@
+    * {
+      box-sizing: border-box;
+    }
+ 
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+ 
+   .cabecalho {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 20px;
+      border: 2px solid grey;
+      margin: 10px;
+    }
+    .logo {
+      color: grey;
+      font-size: 18px;
+    }
+ 
+    .botao-menu {
+      border: 0;
+      background: none;
+      font-size: 28px;
+      cursor: pointer;
+    }
+ 
+    .menu {
+      display: fixed;
+      position: absolute;
+      top: 90px;
+      right: 20px;
+      width: 130px;
+      padding: 8px 0;
+      border: 2px solid #777;
+      background: white;
+    }
+ 
+    .menu.aberto {
+      display: block;
+    }
+ 
+    .menu a {
+      display: block;
+      padding: 8px 20px;
+      color: #222;
+      text-decoration: none;
+    }
+ 
+    .menu a:hover {
+      background: #eee;
+    }
+
+    @media (min-width: 700px) {
+      .botao-menu {
+        display: none;
+      }
+ 
+      .menu {
+        display: flex;
+        position: static;
+        width: auto;
+        padding: 0;
+        border: 0;
+      }
+ 
+      .menu a {
+        padding: 10px;
+      }
+    }
